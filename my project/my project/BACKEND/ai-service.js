@@ -1,9 +1,9 @@
 /**
  * AI Service - Wrapper for Anthropic API via OpenRouter
- * API Key: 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
+ * API Key: [set OPENROUTER_API_KEY in the environment]
  */
 
-const OPENROUTER_API_KEY = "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";
+const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
 const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions';
 
 /**
