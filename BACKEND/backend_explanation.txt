@@ -5,7 +5,7 @@ Backend Technology Stack:
 ----------------------
 1. Runtime: Node.js with Express.js
 2. Database: MongoDB (for document storage) + Supabase (for auth and real-time)
-3. AI Integration: OpenRouter API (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)
+3. AI Integration: OpenRouter API (key from the OPENROUTER_API_KEY environment variable)
 4. API Style: RESTful endpoints with JSON responses
 
 How Backend Works:

@@ -35,7 +35,7 @@ This folder contains the backend implementation for the StartSmart platform. All
 ## Key Implementation Details
 
 ### AI Integration
-- All calculations use the provided API: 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
+- AI calls use an OpenRouter key read from the `OPENROUTER_API_KEY` environment variable
 - Real-time data fetching for 2026 market conditions
 - Industry-specific optimization based on budget constraints
 - Comprehensive error handling and fallback mechanisms
